@@ -11,15 +11,15 @@ This page explains what they do and why they exist.
 gcc main.c mongoose.c -o file_manager
 ```
 
-This build:
+****This build:
 
-enables the terminal interface only
+* enables the terminal interface only
 
-does not start a web server
+* does not start a web server
 
-does not require pthreads
+* does not require pthreads
 
-This is the simplest and most minimal configuration.
+* This is the simplest and most minimal configuration.
 
 ## CLI + Web Build
 
@@ -27,36 +27,36 @@ This is the simplest and most minimal configuration.
 gcc main.c mongoose.c -o file_manager -pthread -DENABLE_WEB_SERVER
 ```
 
-This build:
+****This build:
 
-enables the embedded web server
+* enables the embedded web server
 
-allows browser access via localhost
+* allows browser access via localhost
 
-may use background threads
+* may use background threads
 
-runs CLI and web interface together
+* runs CLI and web interface together
 
-Purpose of -DENABLE_WEB_SERVER
+* Purpose of -DENABLE_WEB_SERVER
 
-ENABLE_WEB_SERVER is a compile-time macro.
+* ENABLE_WEB_SERVER is a compile-time macro.
 
-It is used to:
+****It is used to:
 
-include or exclude web-related code
+* include or exclude web-related code
 
-keep the binary lightweight when web support is not needed
+* keep the binary lightweight when web support is not needed
 
-make optional features explicit
+* make optional features explicit
 
-The web interface is intentionally not enabled by default.
+* The web interface is intentionally not enabled by default.
 
-Purpose of -pthread
+##Purpose of -pthread
 
-The -pthread flag enables:
+****The -pthread flag enables:
 
-thread creation
+* thread creation
 
-proper linking of pthread-related symbols
+* proper linking of pthread-related symbols
 
-It is required only when the web server is compiled in.
+* It is required only when the web server is compiled in.
