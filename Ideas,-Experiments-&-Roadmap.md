@@ -1,24 +1,3 @@
-# Why Does the Program Sometimes Work Without Flags?
-
-### During early development, the program may appear to work without
-### explicit flags due to:
-
-* permissive compiler behavior
-
-* web code paths not fully gated yet
-
-* single-threaded execution paths
-
-* This behavior is acceptable for a prototype and will be refined later.
-
-# Design Principle
-
-### Build modes reflect a core principle of NEXUS:
-
-`Optional features should not be mandatory dependencies.`
-
-`This keeps the system flexible and transparent.`
-
 # Ideas, Experiments & Roadmap
 
 This page tracks ongoing ideas and future directions for NEXUS.
