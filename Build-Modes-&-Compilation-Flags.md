@@ -10,8 +10,9 @@ This page explains what they do and why they exist.
 ```bash
 gcc main.c mongoose.c -o file_manager
 ```
+---
 
-###This build:
+### This build:
 
 * enables the terminal interface only
 
@@ -26,8 +27,9 @@ gcc main.c mongoose.c -o file_manager
 ```bash
 gcc main.c mongoose.c -o file_manager -pthread -DENABLE_WEB_SERVER
 ```
+---
 
-###This build:
+### This build:
 
 * enables the embedded web server
 
@@ -41,7 +43,7 @@ gcc main.c mongoose.c -o file_manager -pthread -DENABLE_WEB_SERVER
 
 * ENABLE_WEB_SERVER is a compile-time macro.
 
-###It is used to:
+### It is used to:
 
 * include or exclude web-related code
 
@@ -51,9 +53,9 @@ gcc main.c mongoose.c -o file_manager -pthread -DENABLE_WEB_SERVER
 
 * The web interface is intentionally not enabled by default.
 
-##Purpose of -pthread
+## Purpose of -pthread
 
-###The -pthread flag enables:
+### The -pthread flag enables:
 
 * thread creation
 
