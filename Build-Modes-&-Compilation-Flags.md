@@ -64,7 +64,7 @@ gcc main.c mongoose.c -o file_manager -pthread -DENABLE_WEB_SERVER
 * It is required only when the web server is compiled in.
 
 
-## Why Does the Program Sometimes Work Without Flags?
+## `Why Does the Program Sometimes Work Without Flags?`
 
 ### During early development, the program may appear to work without
 ### explicit flags due to:
@@ -77,7 +77,7 @@ gcc main.c mongoose.c -o file_manager -pthread -DENABLE_WEB_SERVER
 
 * This behavior is acceptable for a prototype and will be refined later.
 
-# Design Principle
+## `Design Principle`
 
 ### Build modes reflect a core principle of NEXUS:
 
